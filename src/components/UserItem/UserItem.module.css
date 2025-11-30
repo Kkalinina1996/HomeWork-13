@@ -1,0 +1,9 @@
+.userItem {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  list-style: none;
+}
+
+.userItem:hover {
+  background-color: #f9f9f9;
+}
